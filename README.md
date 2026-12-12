@@ -1,7 +1,10 @@
-# Kaggle Template
+# Predicting Employee Attrition
 
-Template repo for Kaggle projects with a clean local workflow **and** an easy way to publish notebooks to Kaggle via the 
-Kaggle API.
+Playground Series - Season 6 Episode 12
+
+## Evaluation
+
+Submissions are evaluated on area under the ROC curve between the predicted probability and the observed target.
 
 ## Quickstart (Local)
 
